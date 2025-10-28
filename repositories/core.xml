@@ -19,8 +19,8 @@
 			<signing key="file:///usr/share/distribution-gpg-keys/alma/RPM-GPG-KEY-AlmaLinux-$releasever"/>
 		</source>
 	</repository>
-	 <repository type="rpm-md" alias="almalinux-kitten-10-beta-riscv64" sourcetype="baseurl" arch="riscv64">
-                <source path="https://build.almalinux.org/pulp/content/copr/eabdullin1-almalinux10-beta-riscv64-almalinux-kitten-10-riscv64-dr/">
+	 <repository type="rpm-md" alias="almalinux-kitten-10-beta-riscv64-baseos" sourcetype="baseurl" arch="riscv64">
+		 <source path="https://riscv64-pungi-10.almalinux.dev:8443/almalinux/10/riscv64/latest_result_almalinux-kitten/compose/BaseOS/riscv64/os/">
                         <signing key="file:///usr/share/distribution-gpg-keys/alma/RPM-GPG-KEY-AlmaLinux-$releasever"/>
                 </source>
         </repository>

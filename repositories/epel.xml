@@ -5,6 +5,6 @@
 		</source>
 	</repository>
 	<packages type="image" patternType="plusRecommended">
-		<package name="epel-release"/>
+		<package name="epel-release" arch="aarch64,ppc64le,s390x,x86_64"/>
 	</packages>
 </image>

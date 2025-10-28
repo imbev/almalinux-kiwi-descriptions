@@ -1,10 +1,10 @@
 <image>
-	<repository type="rpm-md" alias="epel" sourcetype="metalink">
+	<repository type="rpm-md" alias="epel" sourcetype="metalink" arch="aarch64,ppc64le,s390x,x86_64">
 		<source path="https://mirrors.fedoraproject.org/metalink?repo=epel-z-$releasever&amp;arch=$basearch">
 			<signing key="file:///usr/share/distribution-gpg-keys/epel/RPM-GPG-KEY-EPEL-$releasever"/>
 		</source>
 	</repository>
-	<packages type="image" patternType="plusRecommended">
+	<packages type="image" patternType="plusRecommended" arch="aarch64,ppc64le,s390x,x86_64">
 		<package name="epel-release"/>
 	</packages>
 </image>
