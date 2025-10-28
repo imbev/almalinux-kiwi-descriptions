@@ -109,8 +109,10 @@ mkdir -p /var/log/journal
 
 if [[ "$kiwi_profiles" == *"Disk"* ]]; then
 	if [[ "$kiwi_profiles" != *"GNOME"* ]]; then
-		## Enable initial-setup
-		systemctl enable initial-setup.service
+		if [ "$(uname -m)" != "riscv64" ]; then
+			## Enable initial-setup
+			systemctl enable initial-setup.service
+		fi
 		## Enable reconfig mode
 		touch /etc/reconfigSys
 	fi
